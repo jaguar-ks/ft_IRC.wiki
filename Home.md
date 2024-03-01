@@ -179,9 +179,8 @@ which the last parameter determines which type of bot you want to use.
 | **DATE** | `date` | This command is also a bot command it is used to know the date of the **day** |
 > **N.B:** To know more about the commands and there usage you can go [here](https://modern.ircdocs.horse/).
 
-# **Authers & Final mark:**
+# **Authers:**
 
 This project was done by [**jaguar-ks**](https://github.com/jaguar-ks), [**AhlyelAmine**](https://github.com/AhlyelAmine) and [**bleuuone**](https://github.com/bleuuone).
 
-![final_mark](./final_mark.png)
 
